@@ -27,6 +27,7 @@ Beyond engineering, I'm a coffee enthusiast who enjoys exploring new technologie
 <a href="https://github.com/AlaaBenJeddi29/Esprit_5TWIN6_5Bytes"><img src="./assets/card-water.svg" alt="Esprit_5TWIN6_5Bytes" width="49%" /></a>
 <a href="https://github.com/AlaaBenJeddi29/MEMORA_5_BYTES"><img src="./assets/card-memora.svg" alt="MEMORA_5_BYTES" width="49%" /></a>
 <a href="https://github.com/AlaaBenJeddi29/multi-tenant-ticketing-platform"><img src="./assets/card-ticketing.svg" alt="multi-tenant-ticketing-platform" width="49%" /></a>
+<a href="https://github.com/AlaaBenJeddi29/portix-client-portal"><img src="./assets/card-portix.svg" alt="portix-client-portal" width="49%" /></a>
 </p>
 
 <img src="./assets/h-stack.svg" alt="Toolbox" width="100%" />

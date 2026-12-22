@@ -1,6 +1,6 @@
 <img src="./assets/hero.svg" alt="Alaa Ben Jeddi, Software Engineer, Full-Stack and DevOps" width="100%" />
 
-<p align="center"><a href="https://www.linkedin.com/in/alaa-ben-jeddi-842155224/"><img src="https://img.shields.io/badge/LinkedIn-19130e?style=for-the-badge&logo=linkedin&logoColor=ffb020" alt="LinkedIn" /></a> <a href="mailto:Alaa.Benjeddi@esprit.tn"><img src="https://img.shields.io/badge/Email-19130e?style=for-the-badge&logo=gmail&logoColor=ffb020" alt="Email" /></a></p>
+<p align="center"><a href=""><img src="https://img.shields.io/badge/Visit_my_Portfolio-ffb020?style=for-the-badge&logo=vercel&logoColor=19130e" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/alaa-ben-jeddi-842155224/"><img src="https://img.shields.io/badge/LinkedIn-19130e?style=for-the-badge&logo=linkedin&logoColor=ffb020" alt="LinkedIn" /></a> <a href="mailto:Alaa.Benjeddi@esprit.tn"><img src="https://img.shields.io/badge/Email-19130e?style=for-the-badge&logo=gmail&logoColor=ffb020" alt="Email" /></a></p>
 
 <img src="./assets/h-about.svg" alt="About me" width="100%" />
 
@@ -38,10 +38,6 @@ Beyond engineering, I'm a coffee enthusiast who enjoys exploring new technologie
 
 <p align="center">
 <img src="https://streak-stats.demolab.com/?user=AlaaBenJeddi29&hide_border=true&background=0F0B08&ring=FFB020&fire=FFB020&currStreakNum=F7EAD7&sideNums=F7EAD7&currStreakLabel=FFB020&sideLabels=A8927A&dates=A8927A" alt="GitHub streak" />
-</p>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/AlaaBenJeddi29/AlaaBenJeddi29/output/snake.svg" alt="Contribution snake" width="100%" />
 </p>
 
 <p align="center"><b>Always building, always learning, preferably with a good cup of coffee. ☕</b></p>
